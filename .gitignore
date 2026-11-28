@@ -1,2 +1,12 @@
-.venv/
+# Python
 __pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.venv-build/
+
+# PyInstaller output (recreated by build.bat)
+build/
+dist/
+*.spec
